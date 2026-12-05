@@ -104,7 +104,7 @@ Selected Publications
 <li>
   <b>ThermoStill: Distilling Time Series Foundation Model into Thermal Dynamics Model for HVAC Model Predictive Control</b><br>
   Rui Liang, <u>Yang Deng*</u>, Yaohui Liu, Dafang Zhao, Ozan Baris Mulayim, Ittetsu Taniguchi, Dan Wang (*corresponding author)<br>
-  <em>ACM International Conference on Future Energy Systems (e-Energy)</em>, 2026
+  <em>ACM International Conference on Future Energy Systems (e-Energy)</em>, 2026. 
   <a href="/assets/representative_papers/ThermoStill.pdf">[pdf]</a>
 </li>
 
